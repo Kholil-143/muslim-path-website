@@ -1652,6 +1652,52 @@
 :root[data-theme="light"] .waqt-card .wq-bar, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]) .waqt-card .wq-bar{ background:rgba(255,255,255,.16); }
 :root[data-theme="light"] .waqt-card .wq-bar i, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]) .waqt-card .wq-bar i{ background:linear-gradient(90deg, #E8B84B, #FFD97A); }
 :root[data-theme="light"] .waqt-card .wq-nafl, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]) .waqt-card .wq-nafl{ color:rgba(255,255,255,.82); }
+
+/* ===== v5.0 — contrast sweep (Khalilur, 2026-12-08): wherever text sits
+   on a coloured surface, its colour must contrast with that surface.
+   Scoped to the রাজকীয় মেরুন theme, where --gold-2 is a deep maroon
+   (not a bright gold) and several components fell back to grey/dark
+   defaults; the other themes already contrast and are untouched. ===== */
+/* 1. Home top bar + date/profile pills: theme maroon, not grey */
+:root[data-theme="maroon"] .date-chip, :root[data-theme="maroon"] .dates span, :root[data-theme="maroon"] .profile-chip{ background:linear-gradient(160deg, #5E1220, #7A1E2B); border:1px solid #C9A24B; color:#FFF7E0; backdrop-filter:none; }
+:root[data-theme="maroon"] .theme-mini{ background:linear-gradient(160deg, #5E1220, #7A1E2B); border-color:#C9A24B; color:#F6DC96; }
+:root[data-theme="maroon"] .loc-pill{ background:linear-gradient(160deg, #5E1220, #7A1E2B); border-color:#C9A24B; color:#F6DC96; }
+:root[data-theme="maroon"] .loc-pill select{ color:#FFF7E0; }
+/* 2. Home prayer strip: highlighted (next) waqt — name AND time white */
+:root[data-theme="maroon"] .pstrip .pcell.next .pn{ color:#ffffff; }
+:root[data-theme="maroon"] .pstrip .pcell.next .pt{ color:#ffffff; }
+:root[data-theme="maroon"] .pstrip .pcell .now{ color:#7A5A14; }
+/* 3. Gold buttons: bright gold + deep maroon-brown text (was #231a04 on
+   the dark maroon-to-dark-gold gradient — dark on dark). Covers the GPS
+   buttons, "এই জায়গার সময় দেখুন", the permanent-calendar button,
+   "টেস্ট শুনুন", Qibla "কম্পাস চালু করুন", My Mosque save, Find Mosque
+   GPS and the Profile "পড়া চালিয়ে যান" resume button. */
+:root[data-theme="maroon"] .btn.gold{ background:linear-gradient(180deg, #D9B45C, #B98A2F); border-color:#A87F27; color:#2A040B; box-shadow:0 4px 12px rgba(87,24,42,.25); }
+:root[data-theme="maroon"] .themepick button[aria-pressed="true"]{ background:linear-gradient(180deg, #D9B45C, #B98A2F); border-color:#A87F27; color:#2A040B; }
+/* 4. Alarm "বন্ধ করুন": clean cream button with maroon text, pairing
+   with the gold "টেস্ট শুনুন" beside it */
+:root[data-theme="maroon"] #alarmStop{ background:#FFFDF6; border:1px solid #7A1E2B; color:#7A1E2B; box-shadow:none; }
+/* 5. Prayer-times screen: current row = maroon highlight, white text;
+   next row = soft gold wash; badges readable */
+:root[data-theme="maroon"] .ptable tbody tr.now{ background:linear-gradient(90deg, #5E1220, #7A1E2B); color:#ffffff; }
+:root[data-theme="maroon"] .ptable tbody tr.now td, :root[data-theme="maroon"] .ptable tbody tr.now td.time, :root[data-theme="maroon"] .ptable tbody tr.now td.end{ color:#ffffff; }
+:root[data-theme="maroon"] .ptable tbody tr.now .badge{ background:#F6DC96; color:#57182A; }
+:root[data-theme="maroon"] .ptable tbody tr.next{ background:rgba(201,162,75,.20); }
+:root[data-theme="maroon"] .ptable .badge{ background:#E9CE8C; color:#57182A; }
+/* 6. Permanent calendar: today row = maroon highlight, white text;
+   month arrows get a real surface instead of an undefined variable */
+:root[data-theme="maroon"] .caltable tbody tr.today{ background:linear-gradient(90deg, #5E1220, #7A1E2B); color:#ffffff; }
+:root[data-theme="maroon"] .cal-arrow{ background:var(--surface); }
+/* 7. Sweep finds: hadith chip follows the theme (was hard-coded green);
+   daily-ayat source line and bottom-nav inactive labels darkened to
+   readable levels on their light surfaces */
+:root[data-theme="maroon"] .hchip{ background:#7A1E2B; color:#FFF7E0; }
+:root[data-theme="maroon"] .daily .daily-ayah-card .src{ color:#7A5A14; }
+:root[data-theme="maroon"] .bottomnav button{ color:#8A6A52; }
+/* v5.0 addendum (systematic audit): footer Bismillah + tile icon glyphs used
+   var(--gold-2) (deep maroon in this theme) on dark maroon surfaces. */
+:root[data-theme="maroon"] footer .ar{ color:#F6DC96; }
+:root[data-theme="maroon"] .tile .ic{ color:#F6DC96; }
 </style>
 </head>
 <body>
@@ -2237,7 +2283,7 @@
       </div>
       <div class="card" style="margin-top:12px">
         <h3 style="margin-top:0">অ্যাপ সম্পর্কে</h3>
-        <p class="sub" style="margin:0">অ্যাপ সংস্করণ: v4.9</p>
+        <p class="sub" style="margin:0">অ্যাপ সংস্করণ: v5.0</p>
       </div>
     </section>
 
@@ -6391,7 +6437,7 @@ function renderProfile(){
       '<div style="max-width:400px; margin:0 auto">' +
       '<button class="gbtn" id="googleBtn">' + GOOGLE_G + 'Google দিয়ে সাইন ইন</button>' +
       '<p id="googleNote" class="sub" style="margin:10px 0 0; display:none"></p>' +
-      '<p class="sub" style="margin:8px 0 0">অ্যাপ সংস্করণ: v4.9</p>' +
+      '<p class="sub" style="margin:8px 0 0">অ্যাপ সংস্করণ: v5.0</p>' +
       '<div style="display:flex; align-items:center; gap:10px; margin:18px 0"><span style="flex:1; height:1px; background:var(--line)"></span><span style="color:var(--ink-2); font-size:13.5px">অথবা নাম দিয়ে প্রোফাইল</span><span style="flex:1; height:1px; background:var(--line)"></span></div>' +
       '<input type="text" id="pfName" placeholder="আপনার নাম লিখুন" style="width:100%; margin-bottom:10px" maxlength="40" />' +
       '<button class="btn gold" id="pfCreate" style="width:100%">প্রোফাইল তৈরি করুন</button>' +
@@ -6434,7 +6480,7 @@ function renderProfile(){
     '<div class="st"><b>' + bn(tasbih.total) + '</b><span>মোট যিকির</span></div>' +
     '<div class="st"><b>' + bn(BOOKMARKS.length) + '</b><span>বুকমার্ক</span></div>' +
     '</div>' +
-    '<p class="sub" style="margin:12px 0 0">অ্যাপ সংস্করণ: v4.9</p>' +
+    '<p class="sub" style="margin:12px 0 0">অ্যাপ সংস্করণ: v5.0</p>' +
     '<p style="margin:16px 0 0"><button class="btn ghost" id="pfOut">লগ আউট</button></p>' +
     '</div>' +
     '<div class="card" style="margin-top:12px"><h3 style="margin-top:0">আমার বুকমার্ক</h3>' + bmkHtml + '</div>';
@@ -8435,9 +8481,9 @@ $('refreshBtn').addEventListener('click', function(){
 </div>
 <script>
 (function(){
-  /* WEBSITE BUILD ONLY: the app-update popup must never appear on the website. */
+  /* WEBSITE BUILD ONLY: the update checker must never run in a browser. */
   return;
-  var CURRENT = '4.9';
+  var CURRENT = '5.0';
   var APK_URL = 'https://github.com/Kholil-143/Muslim-Path/releases/latest/download/Muslim-Path.apk';
   var shown = false, timer = null;
   function $(id){ return document.getElementById(id); }
