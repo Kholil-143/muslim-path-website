@@ -1524,7 +1524,7 @@
     box-shadow:0 14px 30px rgba(8,26,62,.35);
     backdrop-filter:none;
   }
-  :root[data-theme="light"] .waqt-card{ background:linear-gradient(150deg, #081A3E 0%, #143370 52%, #1F4E9E 100%); }
+  :root[data-theme="light"] .waqt-card{ background:#ffffff; box-shadow:0 14px 30px rgba(0,0,0,.12); }
   :root[data-theme="dark"] .waqt-card{ background:linear-gradient(150deg, #0C0C0C 0%, #171717 52%, #232323 100%); box-shadow:0 14px 30px rgba(0,0,0,.5); }
   @media (prefers-color-scheme: dark){ :root:not([data-theme]) .waqt-card{ background:linear-gradient(150deg, #0C0C0C 0%, #171717 52%, #232323 100%); box-shadow:0 14px 30px rgba(0,0,0,.5); } }
   :root[data-theme="purple"] .waqt-card{ background:linear-gradient(150deg, #180636 0%, #2C0E5E 52%, #47207A 100%); box-shadow:0 14px 30px rgba(34,10,66,.35); }
@@ -1646,15 +1646,69 @@
 
 /* ===== v4.9 light-hero cascade fix (placed in the LAST style block so it
    wins the tie against the older light-design rules of the same weight) ===== */
-:root[data-theme="light"] .waqt-card, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card{ background:linear-gradient(150deg, #081A3E 0%, #143370 52%, #1F4E9E 100%); }
-:root[data-theme="light"] .waqt-card::before, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card::before{ background-image:radial-gradient(rgba(255,255,255,.13) 1.1px, transparent 1.2px); }
-:root[data-theme="light"] .waqt-card .wq-live, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-live{ background:rgba(255,217,122,.14); color:#FFD97A; }
-:root[data-theme="light"] .waqt-card .wq-live .dot, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-live .dot{ background:#E8B84B; }
-:root[data-theme="light"] .waqt-card .wq-clock, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-clock{ color:#FFFFFF; }
-:root[data-theme="light"] .waqt-card .wq-clock small, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-clock small{ color:#FFD97A; }
-:root[data-theme="light"] .waqt-card .wq-bar, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-bar{ background:rgba(255,255,255,.16); }
-:root[data-theme="light"] .waqt-card .wq-bar i, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-bar i{ background:linear-gradient(90deg, #E8B84B, #FFD97A); }
-:root[data-theme="light"] .waqt-card .wq-nafl, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-nafl{ color:rgba(255,255,255,.82); }
+:root[data-theme="light"] .waqt-card, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card{ background:#ffffff; color:#000000; box-shadow:0 14px 30px rgba(0,0,0,.12); }
+:root[data-theme="light"] .waqt-card::before, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card::before{ background-image:linear-gradient(90deg, #111111, #f59e0b); }
+:root[data-theme="light"] .waqt-card .wq-live, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-live{ background:rgba(0,0,0,.05); color:#000000; border-color:#dcdcdc; }
+:root[data-theme="light"] .waqt-card .wq-live .dot, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-live .dot{ background:#f59e0b; }
+:root[data-theme="light"] .waqt-card .wq-clock, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-clock{ color:#000000; }
+:root[data-theme="light"] .waqt-card .wq-clock small, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-clock small{ color:#444444; }
+:root[data-theme="light"] .waqt-card .wq-bar, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-bar{ background:#f2f2f2; }
+:root[data-theme="light"] .waqt-card .wq-bar i, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-bar i{ background:linear-gradient(90deg, #111111, #f59e0b); }
+:root[data-theme="light"] .waqt-card .wq-nafl, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-nafl{ color:#444444; }
+
+/* ===== v5.6 — light theme pure white (Khalilur, 2026-12-09): the old
+   v4.9 "white-navy" hero left a big navy-blue waqt card and a navy
+   next-waqt strip cell on top of the white theme. The card is now
+   pure white, so every text/decoration styled white-or-gold for the
+   navy card flips to black/dark here. Light theme only — the dark,
+   purple, maroon, emerald and coffee cards keep their own colours. ===== */
+:root[data-theme="light"] .waqt-card .nh-dots, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-dots{ opacity:0; }
+:root[data-theme="light"] .waqt-card .nh-medal, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-medal{ opacity:0; }
+:root[data-theme="light"] .waqt-card .nh-mosque, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-mosque{ opacity:.07; }
+:root[data-theme="light"] .waqt-card .nh-mosque path, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-mosque path{ fill:#000000; }
+:root[data-theme="light"] .waqt-card .nh-label, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-label{ color:#8A6D1F; }
+:root[data-theme="light"] .waqt-card .nh-name, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-name{ color:#000000; }
+:root[data-theme="light"] .waqt-card .nh-sub, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-sub{ color:#333333; }
+:root[data-theme="light"] .waqt-card .nh-cur, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-cur{ color:#333333; }
+:root[data-theme="light"] .waqt-card .nh-cur #wqName, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-cur #wqName{ color:#000000; }
+:root[data-theme="light"] .waqt-card .nh-ring-time, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-ring-time{ color:#000000; }
+:root[data-theme="light"] .waqt-card .nh-ring-lab, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-ring-lab{ color:#8A6D1F; }
+:root[data-theme="light"] .waqt-card .nh-ring svg circle:not(#wqRingFg), :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-ring svg circle:not(#wqRingFg){ stroke:rgba(0,0,0,.12); }
+:root[data-theme="light"] .pstrip, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip{ box-shadow:0 10px 24px rgba(0,0,0,.10); }
+:root[data-theme="light"] .pstrip .pn, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pn{ color:#333333; }
+:root[data-theme="light"] .pstrip .pt, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pt{ color:#000000; }
+:root[data-theme="light"] .pstrip .pcell .now, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pcell .now{ color:#8A6D1F; }
+:root[data-theme="light"] .pstrip .pcell.next, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pcell.next{ background:#ffffff; border:1.5px solid #111111; box-shadow:0 6px 14px rgba(0,0,0,.10); }
+:root[data-theme="light"] .pstrip .pcell.next .pn, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pcell.next .pn{ color:#000000; }
+:root[data-theme="light"] .pstrip .pcell.next .pt, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .pstrip .pcell.next .pt{ color:#000000; }
+:root[data-theme="light"] .hero-prayer .hp-foot button, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .hero-prayer .hp-foot button{ border-color:#111111; color:#000000; }
+
+/* ===== v5.6 accents v7 (Khalilur, 2026-12-09): RESTORES the approved
+   v5 off-white state of this (white) theme. v6 put a light-maroon
+   fill here — a misreading: Khalilur's light-maroon request was
+   for the রাজকীয় মেরুন (Royal Maroon) theme itself, not the white
+   theme (that change lives in Fix 4 below, scoped to maroon).
+   So the white theme is back to exactly the v5 sample he approved:
+   the WHOLE .waqt-card (top to bottom, where the old white-navy
+   gradient used to sit) and the date chip (ডিসেম্বর) + location
+   pill (ভাঙ্গা, ফরিদপুর) filled warm off-white #FAF8F5 — the card
+   with a soft neutral border (1px #E9E4DB) + shadow so it still
+   reads as a card against the pure-white page, the chips with
+   neutral #E3DED4 borders. All texts stay exactly as v5 / Fix 2:
+   chip text dark #111111, card texts sharp black/dark, the two
+   labels deep gold, the চলমান badge the Fix 2 grey pill, the ring
+   track rgba(0,0,0,.12), and the gold countdown-ring stroke stays
+   gold — no text blends on the off-white. Everything outside
+   these areas stays exactly as sample v1 (pure white page, black
+   text). ===== */
+:root[data-theme="light"] .waqt-card, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card{ background:#FAF8F5; border:1px solid #E9E4DB; box-shadow:0 12px 26px rgba(0,0,0,.09); }
+:root[data-theme="light"] .waqt-card .wq-live, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .wq-live{ background:rgba(0,0,0,.05); border-color:#dcdcdc; }
+:root[data-theme="light"] .waqt-card .nh-label, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-label{ color:#8A6D1F; }
+:root[data-theme="light"] .waqt-card .nh-ring-lab, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-ring-lab{ color:#8A6D1F; }
+:root[data-theme="light"] .waqt-card .nh-ring svg circle:not(#wqRingFg), :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .waqt-card .nh-ring svg circle:not(#wqRingFg){ stroke:rgba(0,0,0,.12); }
+:root[data-theme="light"] .date-chip, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .date-chip{ background:#FAF8F5; border:1px solid #E3DED4; color:#111111; }
+:root[data-theme="light"] .loc-pill, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .loc-pill{ background:#FAF8F5; border:1px solid #E3DED4; color:#111111; }
+:root[data-theme="light"] .loc-pill select, :root:not([data-theme="dark"]):not([data-theme="purple"]):not([data-theme="maroon"]):not([data-theme="emerald"]):not([data-theme="coffee"]) .loc-pill select{ color:#111111; }
 
 /* ===== v5.0 — contrast sweep (Khalilur, 2026-12-08): wherever text sits
    on a coloured surface, its colour must contrast with that surface.
@@ -1721,6 +1775,76 @@
    var(--gold-2) (deep maroon in this theme) on dark maroon surfaces. */
 :root[data-theme="maroon"] footer .ar{ color:#F6DC96; }
 :root[data-theme="maroon"] .tile .ic{ color:#F6DC96; }
+
+/* ===== v5.6 Fix 4 — রাজকীয় মেরুন theme lightened (Khalilur,
+   2026-12-09): the Royal Maroon theme's main surfaces were a very
+   deep dark maroon / brownish-red (waqt card #38060F → #5E1220 →
+   #8C2434; chips, tab bar, footer, buttons and highlight rows all
+   in the #5E1220 / #7A1E2B family). He asked for those deep
+   surfaces replaced with a LIGHT MAROON treatment — the theme
+   reads as light maroon overall: soft pale maroon surfaces from
+   the same family (#F4E4E7 tints), every text flipped to
+   dark/crisp colours so nothing blends, gold kept only where it
+   stays readable (deep-gold #7A5A14 labels, the gold countdown-
+   ring stroke, gold chip borders, gold buttons from the v5.0
+   sweep). Maroon theme ONLY — the --green-* ramp is untouched
+   (it doubles as this theme's deep-maroon TEXT accent for
+   headings/links on the cream page); no other theme is touched.
+   Placed after the v5.0 sweep block so it wins every tie. ===== */
+/* hero waqt card + inner texts (were white / pale-gold on deep maroon) */
+:root[data-theme="maroon"] .waqt-card{ background:linear-gradient(150deg, #F9EEF1 0%, #F4E0E4 52%, #EFD6DC 100%); box-shadow:0 14px 30px rgba(87,24,42,.16); }
+:root[data-theme="maroon"] .nh-dots{ background-image:radial-gradient(rgba(122,30,43,.13) 1.2px, transparent 1.3px); }
+:root[data-theme="maroon"] .nh-mosque path{ fill:#8C2434; }
+:root[data-theme="maroon"] .waqt-card .wq-live{ background:rgba(122,30,43,.08); color:#7A1E2B; border-color:rgba(122,30,43,.35); }
+:root[data-theme="maroon"] .waqt-card .wq-live .dot{ background:#C99327; }
+:root[data-theme="maroon"] .waqt-card .wq-clock{ color:#401019; }
+:root[data-theme="maroon"] .waqt-card .wq-clock small{ color:#7A5A14; }
+:root[data-theme="maroon"] .waqt-card .nh-label{ color:#7A5A14; }
+:root[data-theme="maroon"] .waqt-card .nh-name{ color:#401019; }
+:root[data-theme="maroon"] .waqt-card .nh-sub{ color:#57182A; }
+:root[data-theme="maroon"] .waqt-card .nh-cur{ color:#8A6A52; }
+:root[data-theme="maroon"] .waqt-card .nh-cur #wqName{ color:#401019; }
+:root[data-theme="maroon"] .waqt-card .nh-ring-time{ color:#401019; }
+:root[data-theme="maroon"] .waqt-card .nh-ring-lab{ color:#7A5A14; }
+:root[data-theme="maroon"] .waqt-card .nh-ring svg circle:not(#wqRingFg){ stroke:rgba(87,24,42,.20); }
+:root[data-theme="maroon"] .waqt-card .wq-bar{ background:rgba(87,24,42,.15); }
+:root[data-theme="maroon"] .waqt-card .wq-bar i{ background:linear-gradient(90deg, #B98A2F, #E8B84B); }
+:root[data-theme="maroon"] .waqt-card .wq-nafl{ color:#8A6A52; }
+/* top tab bar (was deep maroon, white text; selected tab keeps its
+   shipped gold-gradient pill with its #231a04 text) */
+:root[data-theme="maroon"] nav.tabs{ background:linear-gradient(180deg, #F8EAED, #F3DDE1); box-shadow:0 4px 14px rgba(87,24,42,.12); }
+:root[data-theme="maroon"] nav.tabs button{ color:#57182A; }
+:root[data-theme="maroon"] nav.tabs button[aria-selected="true"]{ color:#231a04; }
+:root[data-theme="maroon"] nav.tabs button#themeBtn{ border-color:rgba(87,24,42,.45); }
+/* home top chips + location pill (were deep maroon gradient, cream text) */
+:root[data-theme="maroon"] .date-chip, :root[data-theme="maroon"] .dates span, :root[data-theme="maroon"] .profile-chip{ background:linear-gradient(160deg, #F8EAED, #F1D9DE); border:1px solid #C9A24B; color:#57182A; }
+:root[data-theme="maroon"] .theme-mini{ background:linear-gradient(160deg, #F8EAED, #F1D9DE); border-color:#C9A24B; color:#7A1E2B; }
+:root[data-theme="maroon"] .loc-pill{ background:linear-gradient(160deg, #F8EAED, #F1D9DE); border-color:#C9A24B; color:#57182A; }
+:root[data-theme="maroon"] .loc-pill select{ color:#57182A; }
+/* prayer strip: next-waqt cell (was deep maroon gradient, white text) */
+:root[data-theme="maroon"] .pstrip .pcell.next{ background:linear-gradient(160deg, #F0CFD6, #E7BCC5); box-shadow:0 6px 14px rgba(87,24,42,.18); }
+:root[data-theme="maroon"] .pstrip .pcell.next .pn{ color:#7A1E2B; }
+:root[data-theme="maroon"] .pstrip .pcell.next .pt{ color:#401019; }
+/* footer (was deep maroon, white text) */
+:root[data-theme="maroon"] footer{ background:linear-gradient(180deg, #F8EAED, #F1D9DE); color:#401019; }
+:root[data-theme="maroon"] footer p{ color:#401019; }
+:root[data-theme="maroon"] footer .ar{ color:#7A1E2B; }
+/* primary buttons, table heads, selected pills (were deep maroon
+   gradient with white / cream text; .btn.gold keeps the sweep's
+   gold gradient — higher specificity, untouched) */
+:root[data-theme="maroon"] .btn{ background:linear-gradient(180deg, #F4E0E4, #EFD3D9); border-color:#D9A7B0; color:#57182A; box-shadow:0 4px 12px rgba(87,24,42,.14); }
+:root[data-theme="maroon"] .ptable thead th, :root[data-theme="maroon"] .rakat thead th{ background:linear-gradient(180deg, #F4E0E4, #EFD3D9); color:#57182A; }
+:root[data-theme="maroon"] .seg button[aria-pressed="true"], :root[data-theme="maroon"] .chips button[aria-pressed="true"]{ background:linear-gradient(180deg, #F4E0E4, #EFD3D9); color:#57182A; border-color:#D9A7B0; }
+:root[data-theme="maroon"] .hcard .cat{ background:linear-gradient(180deg, #F4E0E4, #EFD3D9); color:#57182A; }
+/* highlight rows (were deep maroon gradient, white text) */
+:root[data-theme="maroon"] .ptable tbody tr.now{ background:linear-gradient(90deg, #F0CFD6, #E7BCC5); color:#401019; }
+:root[data-theme="maroon"] .ptable tbody tr.now td, :root[data-theme="maroon"] .ptable tbody tr.now td.time, :root[data-theme="maroon"] .ptable tbody tr.now td.end{ color:#401019; }
+:root[data-theme="maroon"] .caltable tbody tr.today{ background:linear-gradient(90deg, #F0CFD6, #E7BCC5); color:#401019; }
+/* hadith chip + tile icon medallions (were deep maroon, pale-gold glyphs) */
+:root[data-theme="maroon"] .hchip{ background:#EFCBD2; color:#57182A; }
+:root[data-theme="maroon"] .tile .ic{ background:radial-gradient(circle at 32% 28%, #F0D3D9, #E3B7BF); color:#57182A; }
+/* toast (was deep maroon, white text) */
+:root[data-theme="maroon"] .toast{ background:#F6E3E7; color:#401019; }
 
   /* ---------- গভীর পান্না (Deep Emerald) theme — added in v5.5:
      deep emerald-teal dark theme; mint/aqua highlights, warm sand-gold
@@ -1919,7 +2043,7 @@
   <div class="hero-in">
     <div class="topbar">
       <span class="date-chip" id="topDateChip">…</span>
-      <button id="themeBtn" class="theme-mini" aria-label="থিম বদলান" title="থিম: সাদা / কালো / বেগুনি / রাজকীয় মেরুন / গভীর পান্না / কফি"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4a6.6 6.6 0 0 0 9.2 9.2z"/></svg></button>
+      <button id="themeBtn" class="theme-mini" aria-label="থিম বদলান" title="থিম: সাদা / কালো / বেগুনি / মেরুন / সবুজ / কফি"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4a6.6 6.6 0 0 0 9.2 9.2z"/></svg></button>
       <span class="top-right">
         <span class="loc-pill">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
@@ -2451,13 +2575,13 @@
       <h2 class="sec">সেটিংস</h2>
       <div class="card">
         <h3 style="margin-top:0">থিম</h3>
-        <p class="sub" style="margin:0 0 10px">অ্যাপের রঙের ধরন বেছে নিন — সাদা, কালো, বেগুনি, রাজকীয় মেরুন, গভীর পান্না বা কফি।</p>
+        <p class="sub" style="margin:0 0 10px">অ্যাপের রঙের ধরন বেছে নিন — সাদা, কালো, বেগুনি, মেরুন, সবুজ বা কফি।</p>
         <div class="themepick">
           <button type="button" data-settheme="light" aria-pressed="false">সাদা</button>
           <button type="button" data-settheme="dark" aria-pressed="false">কালো</button>
           <button type="button" data-settheme="purple" aria-pressed="false">বেগুনি</button>
-          <button type="button" data-settheme="maroon" aria-pressed="false">রাজকীয় মেরুন</button>
-          <button type="button" data-settheme="emerald" aria-pressed="false">গভীর পান্না</button>
+          <button type="button" data-settheme="maroon" aria-pressed="false">মেরুন</button>
+          <button type="button" data-settheme="emerald" aria-pressed="false">সবুজ</button>
           <button type="button" data-settheme="coffee" aria-pressed="false">কফি</button>
         </div>
       </div>
@@ -2498,7 +2622,7 @@
       </div>
       <div class="card" style="margin-top:12px">
         <h3 style="margin-top:0">অ্যাপ সম্পর্কে</h3>
-        <p class="sub" style="margin:0">অ্যাপ সংস্করণ: v5.5</p>
+        <p class="sub" style="margin:0">অ্যাপ সংস্করণ: v5.6</p>
       </div>
     </section>
 
@@ -4690,7 +4814,7 @@ $('reciterSel').addEventListener('change', function(){
   toast('ক্বারী পরিবর্তন করা হয়েছে');
 });
 function markPlaying(){
-  document.querySelectorAll('.ayah .play').forEach(function(b){
+  document.querySelectorAll('.ayah .play[data-play]').forEach(function(b){
     var on = +b.getAttribute('data-play') === playingG;
     b.classList.toggle('playing', on);
     b.innerHTML = on ? '⏸ চলছে…' : '▶ শুনুন';
@@ -5802,7 +5926,7 @@ var TAFSIR = {
 
 /* ================= Theme toggle ================= */
 var THEME_ORDER = ['light', 'dark', 'purple', 'maroon', 'emerald', 'coffee'];
-var THEME_NAMES = { light: 'সাদা', dark: 'কালো', purple: 'বেগুনি', maroon: 'রাজকীয় মেরুন', emerald: 'গভীর পান্না', coffee: 'কফি' };
+var THEME_NAMES = { light: 'সাদা', dark: 'কালো', purple: 'বেগুনি', maroon: 'মেরুন', emerald: 'সবুজ', coffee: 'কফি' };
 function currentTheme(){
   var t = document.documentElement.getAttribute('data-theme');
   if (t === 'blue' || t === 'green') t = 'purple';
@@ -6645,7 +6769,7 @@ function renderProfile(){
       '<div style="max-width:400px; margin:0 auto">' +
       '<button class="gbtn" id="googleBtn">' + GOOGLE_G + 'Google দিয়ে সাইন ইন</button>' +
       '<p id="googleNote" class="sub" style="margin:10px 0 0; display:none"></p>' +
-      '<p class="sub" style="margin:8px 0 0">অ্যাপ সংস্করণ: v5.5</p>' +
+      '<p class="sub" style="margin:8px 0 0">অ্যাপ সংস্করণ: v5.6</p>' +
       '<div style="display:flex; align-items:center; gap:10px; margin:18px 0"><span style="flex:1; height:1px; background:var(--line)"></span><span style="color:var(--ink-2); font-size:13.5px">অথবা নাম দিয়ে প্রোফাইল</span><span style="flex:1; height:1px; background:var(--line)"></span></div>' +
       '<input type="text" id="pfName" placeholder="আপনার নাম লিখুন" style="width:100%; margin-bottom:10px" maxlength="40" />' +
       '<button class="btn gold" id="pfCreate" style="width:100%">প্রোফাইল তৈরি করুন</button>' +
@@ -6688,7 +6812,7 @@ function renderProfile(){
     '<div class="st"><b>' + bn(tasbih.total) + '</b><span>মোট যিকির</span></div>' +
     '<div class="st"><b>' + bn(BOOKMARKS.length) + '</b><span>বুকমার্ক</span></div>' +
     '</div>' +
-    '<p class="sub" style="margin:12px 0 0">অ্যাপ সংস্করণ: v5.5</p>' +
+    '<p class="sub" style="margin:12px 0 0">অ্যাপ সংস্করণ: v5.6</p>' +
     '<p class="sub" id="bkStatus" style="margin:6px 0 0"></p>' +
     '<p style="margin:16px 0 0"><button class="btn ghost" id="pfOut">লগ আউট</button></p>' +
     '</div>' +
@@ -8930,7 +9054,7 @@ function wrapLines(ctx, text, maxW){
 var CARD_BGS = [
   { name:'গভীর বেগুনি',   dir:'diag',   stops:[[0,'#3d1166'],[0.5,'#542084'],[1,'#17052c']],  frame:'#ffffff', title:'#ffffff', ar:'#f7ead0', bn:'#ffffff', sub:'#e3d3fb' },
   { name:'মধ্যরাতের নেভি', dir:'diag',   stops:[[0,'#081A3E'],[0.55,'#143370'],[1,'#1F4E9E']], frame:'#ffffff', title:'#ffffff', ar:'#f7ead0', bn:'#ffffff', sub:'#c9dbfa' },
-  { name:'রাজকীয় মেরুন',  dir:'diag',   stops:[[0,'#20030a'],[0.55,'#5c1220'],[1,'#8C2434']],  frame:'#e8c87a', title:'#f3d9a4', ar:'#f7ead0', bn:'#ffffff', sub:'#f0d9b5' },
+  { name:'মেরুন',  dir:'diag',   stops:[[0,'#20030a'],[0.55,'#5c1220'],[1,'#8C2434']],  frame:'#e8c87a', title:'#f3d9a4', ar:'#f7ead0', bn:'#ffffff', sub:'#f0d9b5' },
   { name:'খাঁটি কালো',     dir:'vert',   stops:[[0,'#26262b'],[0.55,'#101013'],[1,'#000000']],  frame:'#c9a24b', title:'#e8c87a', ar:'#f7ead0', bn:'#ffffff', sub:'#d9d9d9' },
   { name:'গোধূলি ইন্ডিগো', dir:'diag',   stops:[[0,'#141038'],[0.55,'#312e81'],[1,'#4c1d95']],  frame:'#ffffff', title:'#ffffff', ar:'#f7ead0', bn:'#ffffff', sub:'#d5d0f7' },
   { name:'সোনালি গোধূলি',  dir:'diag',   stops:[[0,'#170b01'],[0.55,'#5f3606'],[1,'#8a5a0d']],  frame:'#f3d9a4', title:'#fbeecd', ar:'#fbeecd', bn:'#ffffff', sub:'#f7ead0' },
@@ -9164,7 +9288,7 @@ $('refreshBtn').addEventListener('click', function(){
 (function(){
   /* WEBSITE BUILD ONLY: the app-update popup must never appear on the website. */
   return;
-  var CURRENT = '5.5';
+  var CURRENT = '5.6';
   var APK_URL = 'https://github.com/Kholil-143/Muslim-Path/releases/latest/download/Muslim-Path.apk';
   var shown = false, timer = null;
   function $(id){ return document.getElementById(id); }
